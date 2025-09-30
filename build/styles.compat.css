@@ -1,0 +1,30 @@
+:root {
+  --cor-principal: #2466f8;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #2466f8, #00c6ff);
+  background: linear-gradient(to right, var(--cor-principal), #00c6ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Recurso moderno: nesting */
+button {
+  color: white;
+  background: black;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+}
+button:hover {
+    background: #2466f8;
+    background: var(--cor-principal);
+    cursor: pointer;
+  }
+/*# sourceMappingURL=styles.compat.css.map */
